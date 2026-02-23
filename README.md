@@ -1,1 +1,1 @@
-See wiki for instructions: https://github.com/UCSC-CSE-114A/04-nano/wiki/README
+See wiki for instructions: https://github.com/ucsc-cse114a-01-sp25/04-nano/wiki/README

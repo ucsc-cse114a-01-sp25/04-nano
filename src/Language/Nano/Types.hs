@@ -1,5 +1,7 @@
 {-# LANGUAGE OverloadedStrings #-}
 
+{- HLINT ignore -}
+
 module Language.Nano.Types where
 
 import           GHC.Exts( IsString(..) )
